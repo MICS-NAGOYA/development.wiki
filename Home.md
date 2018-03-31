@@ -1,0 +1,12 @@
+## 運用ツール
+- [Trello](https://trello.com/b/0RyuKDR5/2)
+- Slack
+- [IFTTT](https://ifttt.com/discover)
+- [Zapier](https://zapier.com/app/explore)
+- [Google Drive](https://drive.google.com/drive/u/0/folders/0B-Ifxd4cQpwbN2Z2eU5yVUJva1E)
+- [サーバー(heteml)](https://heteml.jp/)
+- [ドメイン(muumuu)](https://muumuu-domain.com/)
+- [ABテスト(Analytics Solutions Optimize)](https://www.google.com/analytics/optimize/)
+- [AIアナリスト](https://wacul-ai.com/?utm_source=liskul&utm_medium=cpv&utm_campaign=search-console)
+- [GA](https://analytics.google.com/analytics/web/?authuser=1#management/Settings/a79202503w118295728p123740442/%3Fm.page%3DPropertySettings%26m-content-embed.state%3Dembed.admin.integrations.wmx%26m-content-embed.dataset%3Da79202503w154693017p156424545%26m-content-embed.noForward%3Dfalse%26m-content-embed.m-content-embed.state%3Dembed.admin.integrations.wmx/)
+- Google Search Console 
